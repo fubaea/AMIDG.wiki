@@ -1,5 +1,8 @@
 Pelas contribuições na elaboração deste documento.
 
-Co-Autores:
+###Autor:
+[Fubá Educação Ambiental e Criatividade](https://www.fubaea.com.br)
+
+###Co-Autores:
 
 [Leonardo Germano Roese](https://www.github.com/leonardoroese)
