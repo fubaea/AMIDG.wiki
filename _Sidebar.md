@@ -1,6 +1,9 @@
 Visão Geral
+
 Pre-requisitos
+
 Níveis de Acessibilidade
+
 Implementação
 * Considerações
 * PG - Público Geral 
