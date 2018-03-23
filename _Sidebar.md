@@ -1,6 +1,6 @@
 Visão Geral
 
-Públicos
+[Públicos](https://github.com/fubaea/AMIDG/wiki/P%C3%BAblicos)
 
 Níveis de Acessibilidade
 
