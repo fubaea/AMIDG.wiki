@@ -14,3 +14,5 @@ Implementação
 * PDV - Deficiência Visual
 * PDF - Deficiência Física
 * PDM - Deficiência Múltipla
+
+[Créditos](https://github.com/fubaea/AMIDG/wiki/Cr%C3%A9ditos)
