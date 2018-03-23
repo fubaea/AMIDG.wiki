@@ -1,4 +1,4 @@
-Visão Geral
+[Visão Geral](https://github.com/fubaea/AMIDG/wiki)
 
 [Públicos](https://github.com/fubaea/AMIDG/wiki/P%C3%BAblicos)
 
