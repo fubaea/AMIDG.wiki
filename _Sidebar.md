@@ -1,11 +1,7 @@
 Visão Geral
-
 Pre-requisitos
-
 Níveis de Acessibilidade
-
 Implementação
-
 * Considerações
 * PG - Público Geral 
 * PTGD - Transtorno Global de Desenvolvimento
