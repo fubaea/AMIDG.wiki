@@ -1,4 +1,4 @@
-Agradecemos pelas contribuições na elaboração deste documento:
+Pelas contribuições na elaboração deste documento.
 
 Co-Autores:
 
