@@ -1,8 +1,10 @@
 Visão Geral
 
-Pre-requisitos
+Públicos
 
 Níveis de Acessibilidade
+
+Dispositivos
 
 Implementação
 * Considerações
