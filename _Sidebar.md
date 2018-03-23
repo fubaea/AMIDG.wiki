@@ -4,7 +4,7 @@ Visão Geral
 
 [Níveis de Acessibilidade](https://github.com/fubaea/AMIDG/wiki/N%C3%ADveis-de-Acessibilidade)
 
-Dispositivos
+[Dispositivos](https://github.com/fubaea/AMIDG/wiki/Dispositivos)
 
 Implementação
 * Considerações
