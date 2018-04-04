@@ -7,7 +7,7 @@
 [Dispositivos](https://github.com/fubaea/AMIDG/wiki/Dispositivos)
 
 [Implementação](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o)
-* Considerações
+* [Considerações](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o---Considera%C3%A7%C3%B5es)
 * PG - Público Geral 
 * PTGD - Transtorno Global de Desenvolvimento
 * PDA - Deficiência Auditiva
