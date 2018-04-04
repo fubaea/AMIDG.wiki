@@ -11,7 +11,7 @@
 * PG - Público Geral 
 * PTGD - Transtorno Global de Desenvolvimento
 * PDA - Deficiência Auditiva
-* PDV - Deficiência Visual
+* [PDV - Deficiência Visual](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o-PDV)
 * PDF - Deficiência Física
 * PDM - Deficiência Múltipla
 
