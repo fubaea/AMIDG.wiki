@@ -6,7 +6,7 @@
 
 [Dispositivos](https://github.com/fubaea/AMIDG/wiki/Dispositivos)
 
-Implementação
+[Implementação](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o)
 * Considerações
 * PG - Público Geral 
 * PTGD - Transtorno Global de Desenvolvimento
