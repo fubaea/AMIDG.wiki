@@ -20,6 +20,21 @@ Mais sobre impressoras 3d:
 
 [https://pt.wikipedia.org/wiki/Impressão_3D](https://pt.wikipedia.org/wiki/Impressão_3D)
 
+Vamos conhecer alguns dispositivos que possibilitam a interação com meios digitais, tecnologia assistiva.
+
+## Dispositivos ##
+
+### Deficiêntes Visuais, Cegos ###
+
+* Impressora de Braille ::pesquisando...
+* Scanner de Texto ::pesquisando...
+
+
+### Deficiêntes Auditivos, Surdos ###
+
+* Leitores ::pesquisando...
+
+
 
 ## Software Drivers ##
 
