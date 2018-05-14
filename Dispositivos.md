@@ -39,6 +39,13 @@ Os smartphones atualmente possuiem uma série de sensores integrados (bússola, 
 
 Utilizando da tecnologia NFC (Near Field Communication) e uso de Tags é possível criar experiências interativas e facilitar o acesso a determinadas informações, além automatizar tarefas.
 
+Uso de Tags:
+::pesquisando
+
+
+* Orientação (bússola, altímetro, GPS)
+
+Com a utilização de hardware para orientação espacial....::pesquisando
 
 ### Foco em deficiêntes visuais, Cegos ###
 
