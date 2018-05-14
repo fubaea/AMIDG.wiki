@@ -18,7 +18,7 @@ Outro impulso para o desenvolvimento de protótipos e hardware para acessibilida
 
 Mais sobre impressoras 3d:
 
-[https://pt.wikipedia.org/wiki/Impressão_3D] (https://pt.wikipedia.org/wiki/Impressão_3D)
+[https://pt.wikipedia.org/wiki/Impressão_3D](https://pt.wikipedia.org/wiki/Impressão_3D)
 
 
 ## Software Drivers ##
