@@ -20,6 +20,8 @@ Mais sobre impressoras 3d:
 
 [https://pt.wikipedia.org/wiki/Impressão_3D](https://pt.wikipedia.org/wiki/Impressão_3D)
 
+O desenvolvimento de sistemas e interfaces exigem interação com alguns desses dispositivos se o objetivo é criar uma interface acessível inclusiva.
+
 Vamos conhecer alguns dispositivos que possibilitam a interação com meios digitais, tecnologia assistiva.
 
 ## Dispositivos ##
