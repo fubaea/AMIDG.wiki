@@ -35,7 +35,8 @@ Alguns são mais específicos para certos públicos, como vamos abordar a seguir
 
 Os smartphones atualmente possuiem uma série de sensores integrados (bússola, GPS, NFC, giroscópio, altímetro, entre outros) que podem ser utilizados na criação de interfaces acessíveis.
 
-*NFC
+* NFC
+
 Utilizando da tecnologia NFC (Near Field Communication) e uso de Tags é possível criar experiências interativas e facilitar o acesso a determinadas informações, além automatizar tarefas.
 
 
