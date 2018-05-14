@@ -26,13 +26,26 @@ Vamos conhecer alguns dispositivos que possibilitam a interação com meios digi
 
 ## Dispositivos ##
 
-### Deficiêntes Visuais, Cegos ###
+Alguns dispositivos encontrados no mercado podem ser utilizados para o acesso universal, público geral com ou sem necessidades especiais. São dispositivos que incrementam a usabilidade das interfaces e facilitam a interação homem-máquina.
+
+Alguns são mais específicos para certos públicos, como vamos abordar a seguir.
+
+
+### Em Smartphones ###
+
+Os smartphones atualmente possuiem uma série de sensores integrados (bússola, GPS, NFC, giroscópio, altímetro, entre outros) que podem ser utilizados na criação de interfaces acessíveis.
+
+*NFC
+Utilizando da tecnologia NFC (Near Field Communication) e uso de Tags é possível criar experiências interativas e facilitar o acesso a determinadas informações, além automatizar tarefas.
+
+
+### Foco em deficiêntes visuais, Cegos ###
 
 * Impressora de Braille ::pesquisando...
 * Scanner de Texto ::pesquisando...
 
 
-### Deficiêntes Auditivos, Surdos ###
+### Foco em deficiêntes auditivos, Surdos ###
 
 * Leitores ::pesquisando...
 
