@@ -1,18 +1,27 @@
 # Dispositivos Devices/Hardware
 
-Existem diversos dispostivos (aparatos tecnológicos) que podem auxiliar portadores de deficiência motora e cognitiva, também os cegos e surdos a interagir com os meios digitais e o ambiente que nos envolve. Nesta seção trazemos alguns dos principais dispositivos disponíveis no mercado.
+Existem diversos dispostivos (aparatos tecnológicos) que podem auxiliar portadores de deficiência motora e cognitiva, também cegos e surdos a interagir com os meios digitais e o ambiente que nos envolve. Nesta seção trazemos alguns dos principais dispositivos disponíveis no mercado.
 
-Sabendo da existencia destes, podemos desenvolver interfaces de software, seja web, mobile ou computados pessoal, integradas ou preparadas para receber essa interação.
+Sabendo da existência destes, podemos desenvolver interfaces por meio de software, seja web, mobile ou computador pessoal que estejam integradas ou preparadas para receber essa interação.
 
-Com a evolução da eletrônica, micro-eletrônica, robótica, mecatrônica e sistemas digitais, vemos aumentar cada vez mais as possibilidades de se desenvolver equipamentos auxiliáres, que até mesmo possam ser incorporados aos seres humanos aumentando sua capacidade motora e cognitiva, substituindo ou chegando ao ponto de aprimorar algumas funções. Porém ainda há um longo caminho a se percorrer não só em termos tecnológicos, mas na sociedade, que deve pensar sempre em desenvolver interfaces inclusivas desde o princípio de sua concepção.
+Com a evolução da eletrônica, micro-eletrônica, robótica, mecatrônica e sistemas digitais, vemos aumentar cada vez mais as possibilidades de se desenvolver equipamentos acessíveis, com possibilidade até mesmo de serem incorporados aos seres humanos aumentando sua capacidade motora e cognitiva, substituindo, ou a ponto de aprimorar nossas funções. Mas ainda há um longo caminho a se percorrer nesse sentido, não só em termos tecnológicos, mas na sociedade precisa pensar de forma inclusiva e desenvolver interfaces que propiciem essa inclusão desde sua concepção inicial.
 
-A Raspberry Pi, Arduino, CubieTech são principais fornecedoras placas de micro-computadores para desenvolvimento de hardware e software e são amplamente utilizadas na criação de robôs, dispositivos periféricos, automação comercial e residencial, entre outras aplicações. Muitos dispositivos de acessibilidade de baixo custo são e podem ser desenvolvidos utilizando essa capacidade computacional.
+Temos no mercado empresas como Raspberry Pi, Arduino, CubieTech, que são principais fornecedoras placas de micro-computadores para desenvolvimento de hardware e software e são amplamente utilizadas na criação de robôs, dispositivos periféricos, automação comercial e residencial, entre outras aplicações. Muitos dispositivos de acessibilidade de baixo custo são e podem ser desenvolvidos utilizando essa capacidade computacional.
 
 [https://www.raspberrypi.org/](https://www.raspberrypi.org/)
 
 [https://arduino.cc](https://arduino.cc)
 
 [http://www.cubietech.com/](http://www.cubietech.com/)
+
+Outro impulso para o desenvolvimento de protótipos e hardware para acessibilidade é a popularização e facilidade de aquisição de impressoras 3D. Essas impressoras facilitam muito a criação de protótipos, utilizando conhecimentos em física, biologia, mecânica, eletrônica e desenvolvimento de software em conjunto, temos ampliado muito as possibilidades. Atualmente existem diversos projetos que utilizam essa soma para produzir hardware com maior capacidade e menor curso.
+
+Mais sobre impressoras 3d:
+
+[https://pt.wikipedia.org/wiki/Impress%C3%A3o_3D] (https://pt.wikipedia.org/wiki/Impress%C3%A3o_3D)
+
+
+
 
 
 
