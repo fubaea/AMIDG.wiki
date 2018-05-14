@@ -33,7 +33,7 @@ Alguns são mais específicos para certos públicos, como vamos abordar a seguir
 
 ### Em Smartphones ###
 
-Os smartphones atualmente possuiem uma série de sensores integrados (bússola, GPS, NFC, giroscópio, altímetro, entre outros) que podem ser utilizados na criação de interfaces acessíveis.
+Os smartphones atualmente possuem uma série de sensores integrados (bússola, GPS, NFC, giroscópio, altímetro, entre outros) que podem ser utilizados na criação de interfaces acessíveis. Também podem ser considerados dispositivos de acessibilidade propriamente, já que por meio de software e sensores proporcionam essa interação.
 
 * NFC
 
