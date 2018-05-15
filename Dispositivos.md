@@ -40,8 +40,38 @@ Os smartphones atualmente possuem uma série de sensores integrados (bússola, G
 Utilizando da tecnologia NFC (Near Field Communication) e uso de Tags é possível criar experiências interativas e facilitar o acesso a determinadas informações, além automatizar tarefas.
 
 Uso de Tags:
-::pesquisando
 
+  NFC tags é uma tecnologia sem fio que permite a transferência de 
+dados entre dois aparelhos compatíveis com a mesma. Uma NFC tag consiste 
+em três componentes básicos: NFC chip, uma antena e algo que mantenha os dois juntos, por exemplo um adesivo.
+NFC stickers (adesivos) possuem um microchip com uma pequena quantidade
+de memória e a tecnologia necessária para permitir que se comunique.
+Sua antena é como uma bobina que, no caso dos adesivos, não deverá ter
+mais que uma fração de milímetros de espessura, desta forma cabem
+facilmente em um fino pedaço de papel. Esta tecnologia não se limita
+apenas ao uso de adesivos, outros objetos como pulseiras, chaveiros
+ou até mesmos rótulos podem ser referidos como produos NFC.
+ 
+ Existe uma grande variedade de tipos de dados que podem ser armazenados
+em uma NFC tag (URLs, números de telefone, numeros de ID, etc). Os
+dados são geralmente armazenados no formato NDEF (NFC data exchange
+format). Esta padronização do formato permite que praticamente qualquer
+dispositivo com NFC ativo poderá ler e interpretar os dados e seu tipo.
+  
+Sua capacidade de armazenamento varia dependendo do tipo de NFC utilizado,
+um chip NFC padrão pode armazenar de 48 bytes a 2 kilobytes, e pode transmitir
+informações numa velocidade de 106 kbits/s. Entretanto isso
+é tudo que se precisa, por exemplo você não precisará armazenar um site completo no chip,
+apenas uma URL que irá redirecionar o usuário para um site completo hospedado na web ou um número
+identificador que buscará mais informações sobre o objeto identificado na nuvem.
+ 
+ As NFCs tags podem ser lidas e codificadas de praticamente qualquer dispositivo
+Android e por dispositivos IOS 11 via app. Seu alcance
+como o próprio nome sugere é bem curto, geralmente variando entre 8-10cm. As tags
+podem ser bloqueadas para que os dados escritos não possam ser alterados, geralmente 
+uma vez que são bloqueadas elas não podem ser desbloqueadas, porém é importante ressaltar
+que os processos de codificação e bloqueio são duas ações diferentes e as tags podem ser
+recodificadas inúmeras vezes até que sejam bloqueadas.
 
 * Orientação (bússola, altímetro, GPS)
 
