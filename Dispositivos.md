@@ -75,6 +75,12 @@ recodificadas inúmeras vezes até que sejam bloqueadas.
 
 * Orientação (bússola, altímetro, GPS)
 
+Analisar:
+
+[https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6838194](Activity Recognition with Smartphone Sensors)
+
+[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5375851/](Sensor-Based Assistive Devices for Visually-Impaired People)
+
 Com a utilização de hardware para orientação espacial....::pesquisando
 
 ### Foco em deficiêntes visuais, Cegos ###
