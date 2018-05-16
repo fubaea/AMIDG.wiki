@@ -81,6 +81,8 @@ Analisar:
 
 [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5375851/](Sensor-Based Assistive Devices for Visually-Impaired People)
 
+[http://disabilityhorizons.com/2018/01/top-assistive-technology-and-apps-for-people-with-sight-loss/](Apps and Devices)
+
 Com a utilização de hardware para orientação espacial....::pesquisando
 
 ### Foco em deficiêntes visuais, Cegos ###
