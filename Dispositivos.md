@@ -104,7 +104,7 @@ _Equipamentos de entrada e saída (síntese de voz, Braille), auxílios alternat
 **Microlight Switch (Acionador)**
 Acionadores sensíveis
 
-![Microlight Switch](https://cdn.shopify.com/s/files/1/0238/0391/products/buddy-button_600x600.jpg?v=1493998262 =200x)
+![Microlight Switch](https://cdn.shopify.com/s/files/1/0238/0391/products/buddy-button_600x600.jpg?v=1493998262)
 
 [Produto da Tecla](https://gettecla.com/collections/switches)
 
