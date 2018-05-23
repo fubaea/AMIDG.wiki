@@ -1,12 +1,12 @@
 # Dispositivos Devices/Hardware
 
-Existem diversos dispostivos (aparatos tecnológicos) que podem auxiliar portadores de deficiência motora e cognitiva, também cegos e surdos a interagir com os meios digitais e o ambiente que nos envolve. Nesta seção trazemos alguns dos principais dispositivos disponíveis no mercado.
+Existem diversos dispositivos (aparatos tecnológicos) que podem auxiliar pessoas com deficiência física, intelectual, visual ou cegueira, deficiência auditiva ou surdez, além de múltiplas deficiências e surdocegueira, a interagir com os meios digitais e o ambiente que nos envolve. Nesta seção trazemos alguns dos principais dispositivos disponíveis no mercado.
 
 Sabendo da existência destes, podemos desenvolver interfaces por meio de software, seja web, mobile ou computador pessoal que estejam integradas ou preparadas para receber essa interação.
 
-Com a evolução da eletrônica, micro-eletrônica, robótica, mecatrônica e sistemas digitais, vemos aumentar cada vez mais as possibilidades de se desenvolver equipamentos acessíveis, com possibilidade até mesmo de serem incorporados aos seres humanos aumentando sua capacidade motora e cognitiva, substituindo, ou a ponto de aprimorar nossas funções. Mas ainda há um longo caminho a se percorrer nesse sentido, não só em termos tecnológicos, mas na sociedade precisa pensar de forma inclusiva e desenvolver interfaces que propiciem essa inclusão desde sua concepção inicial.
+Com a evolução da eletrônica, micro-eletrônica, robótica, mecatrônica e sistemas digitais, vemos aumentar cada vez mais as possibilidades de se desenvolver equipamentos acessíveis, com possibilidade até mesmo de serem incorporados aos seres humanos aumentando sua capacidade motora e cognitiva, substituindo, ou a ponto de aprimorar nossas funções. Mas ainda há um longo caminho a se percorrer nesse sentido, não só em termos tecnológicos, mas a sociedade precisa pensar de forma inclusiva e desenvolver interfaces que propiciem essa inclusão desde sua concepção inicial.
 
-Temos no mercado empresas como Raspberry Pi, Arduino, CubieTech, que são principais fornecedoras placas de micro-computadores para desenvolvimento de hardware e software e são amplamente utilizadas na criação de robôs, dispositivos periféricos, automação comercial e residencial, entre outras aplicações. Muitos dispositivos de acessibilidade de baixo custo são e podem ser desenvolvidos utilizando essa capacidade computacional.
+Temos no mercado empresas como Raspberry Pi, Arduino, CubieTech, que são as principais fornecedoras de placas de micro-computadores para desenvolvimento de hardware e software e são amplamente utilizadas na criação de robôs, dispositivos periféricos, automação comercial e residencial, entre outras aplicações. Muitos dispositivos de acessibilidade de baixo custo são e podem ser desenvolvidos utilizando essa capacidade computacional.
 
 [https://www.raspberrypi.org/](https://www.raspberrypi.org/)
 
@@ -22,7 +22,7 @@ Mais sobre impressoras 3d:
 
 O desenvolvimento de sistemas e interfaces exigem interação com alguns desses dispositivos se o objetivo é criar uma interface acessível inclusiva.
 
-Vamos conhecer alguns dispositivos que possibilitam a interação com meios digitais, tecnologia assistiva.
+Vamos conhecer alguns dispositivos que possibilitam a interação de pessoas com meios digitais.
 
 ## Dispositivos ##
 
@@ -33,11 +33,11 @@ Alguns são mais específicos para certos públicos, como vamos abordar a seguir
 
 ### Em Smartphones ###
 
-Os smartphones atualmente possuem uma série de sensores integrados (bússola, GPS, NFC, giroscópio, altímetro, entre outros) que podem ser utilizados na criação de interfaces acessíveis. Também podem ser considerados dispositivos de acessibilidade propriamente, já que por meio de software e sensores proporcionam essa interação.
+Os smartphones atualmente possuem uma série de sensores integrados (bússola, GPS, NFC, giroscópio, altímetro, entre outros) que podem ser utilizados na criação de interfaces acessíveis. Também podem ser considerados propriamente como dispositivos de acessibilidade já que por meio de softwares e sensores proporcionam essa interação.
 
 * NFC
 
-Utilizando da tecnologia NFC (Near Field Communication) e uso de Tags é possível criar experiências interativas e facilitar o acesso a determinadas informações, além automatizar tarefas.
+Utilizando da tecnologia NFC (Near Field Communication) e uso de Tags é possível criar experiências interativas e facilitar o acesso a determinadas informações, além de automatizar tarefas.
 
 Uso de Tags:
 
@@ -56,7 +56,7 @@ ou até mesmos rótulos podem ser referidos como produos NFC.
 em uma NFC tag (URLs, números de telefone, numeros de ID, etc). Os
 dados são geralmente armazenados no formato NDEF (NFC data exchange
 format). Esta padronização do formato permite que praticamente qualquer
-dispositivo com NFC ativo poderá ler e interpretar os dados e seu tipo.
+dispositivo com NFC ativo poderá ler e interpretar os dados e o seu tipo.
   
 Sua capacidade de armazenamento varia dependendo do tipo de NFC utilizado,
 um chip NFC padrão pode armazenar de 48 bytes a 2 kilobytes, e pode transmitir
@@ -85,9 +85,9 @@ Analisar:
 
 Com a utilização de hardware para orientação espacial....::pesquisando
 
-### Foco em deficiêntes visuais, Cegos ###
+### Deficiência visual/cegueira ###
 
-* Impressora de Braille :
+* Impressora Braille:
  Braile é um sistema de linguagem utilizada por pessoas com deficiência visual, consiste em 64 símbolos, que são resultados da combinação de 6 pontos em relevo que são colocados em duas colunas de três pontos cada. 
  A impressora Braille imprime os pontos em relevo em uma folha mais consistente que a que utilizamos para uma impressão normal. São muito menos acessíveis por seu alto preço no mercado.
 
