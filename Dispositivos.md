@@ -101,6 +101,12 @@ Temos alguns dispositivos voltados para esse público, que possibilitam ou facil
 
 _Equipamentos de entrada e saída (síntese de voz, Braille), auxílios alternativos de acesso (ponteiras de cabeça, de luz), teclados modificados ou alternativos, acionadores, softwares especiais (de reconhecimento de voz, etc.), que permitem as pessoas com deficiência a usarem o computador._  [www.assistiva.com.br](http://www.assistiva.com.br/tassistiva.html)
 
+**Microlight Switch (Acionador)**
+Acionadores sensíveis
+
+![Microlight Switch (Tecla)](https://cdn.shopify.com/s/files/1/0238/0391/products/buddy-button_600x600.jpg?v=1493998262 =200x)
+[Produto da Tecla](https://gettecla.com/collections/switches)
+
 
 
 **Links para empresas (fornecedores)**
