@@ -97,11 +97,17 @@ Com a utilização de hardware para orientação espacial....::pesquisando
 
 ### Foco em deficiêntes físicos ou mobilidade reduzida ###
 
+Temos alguns dispositivos voltados para esse público, que possibilitam ou facilitam o acesso a computadores através de interfaces própriamente desenvolvidas.
+
+_Equipamentos de entrada e saída (síntese de voz, Braille), auxílios alternativos de acesso (ponteiras de cabeça, de luz), teclados modificados ou alternativos, acionadores, softwares especiais (de reconhecimento de voz, etc.), que permitem as pessoas com deficiência a usarem o computador. _ [www.assistiva.com.br](http://www.assistiva.com.br/tassistiva.html)
+
+
 
 **Links para empresas (fornecedores)**
 
 [Tecla (Canadá)](https://gettecla.com)
 
+[AbleNet Inc (EUA)](https://www.ablenetinc.com/)
 
 
 ## Software Drivers ##
