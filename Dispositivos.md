@@ -97,7 +97,19 @@ Com a utilização de hardware para orientação espacial....::pesquisando
 
 ### Foco em deficiêntes auditivos, Surdos ###
 
-* Leitores ::pesquisando...
+**Alertas Visuais**
+
+Existem diversos gadgets que conectados a portas de áudio, usb, ou conexões proprietárias que exibem notificações visuais ou vibratórias para surdos e deficientes auditivos. Também podem ser utilizados pelo público geral.
+A questão é que para desenvolver interfaces acessíveis temos que explorar esses recursos de alerta utilizando portas de comunicação disponíveis.
+
+**Amplificadores**
+
+Outro hardware que pode ser utilizado por deficientes auditivos (parciais) são os amplificadores de áudio, mas esses não necessitam nenhuma interação ou providência em software ou interface para operar.
+
+**Conversores**
+
+Conversores de áudio em libras ou texto são periféricos muito utilizados para proporcionar a comunicação entre pessoas por telefone por exemplo, ou traduzir o que se passa em um ambiente. Porém essa funcionalidade se aplica mais a software do que hardware, sendo o hardware utilizado um computador ou smartphone carregado de um sistema específico para esse fim. 
+A inteligência artificial, o aprendizado de máquina está evoluindo e permite fazer essa tradução de áudio para vídeo ou texto com maior precisão.
 
 ### Foco em deficiêntes físicos ou mobilidade reduzida ###
 
