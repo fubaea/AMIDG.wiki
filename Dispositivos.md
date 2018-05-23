@@ -105,9 +105,17 @@ Esta Tecnologia também está disponível em formatos de relógios, neste o disp
 Braile é um sistema de linguagem utilizada por pessoas com deficiência visual, consiste em 64 símbolos, que são resultados da combinação de 6 pontos em relevo que são colocados em duas colunas de três pontos cada. 
  A impressora Braille imprime os pontos em relevo em uma folha mais consistente que a que utilizamos para uma impressão normal. São muito menos acessíveis por seu alto preço no mercado.
 
+##### Mais referências: 
+[https://pt.wikipedia.org](https://pt.wikipedia.org/wiki/Braille)                                                                                                      
+[https://pt.wikipedia.org](https://pt.wikipedia.org/wiki/Tecnologia_assistiva)
+
 * #### Scanner de Texto : 
 Esse dispositivo escaneia o documento posicionado em sua lente e então consegue separar o texto da imagem, por meio de softwares de reconhecimento ótico de caracteres (O.C.R), criando um arquivo onde um leitor de tela consegue ler em voz alta o texto. Por meio dessa tecnologia as pessoas com deficiência visual podem escolher livros e digitalizá-los de forma autônoma, obtendo informação da fonte original.
  Uma forma mais simples de conseguir esse resultado é por meio de aplicativos de smartfone que escaneiam o texto por meio da câmera, mas a eficiência de tais aplicativos não é tão alta quando de um scanner de texto. 
+
+##### Mais referências: 
+[http://jogandoascegas.com.br](http://jogandoascegas.com.br/slep-aplicativo-transforma-seu-celular-em-um-scanner-e-le-textos-impressos/)                                                                                                      
+[http://www.livroacessivel.org](http://www.livroacessivel.org/blog/scanner-a-salvacao-da-leitura-das-pessoas-com-deficiencia-visual/)
 
 
 ### Foco em deficiêntes auditivos, Surdos ###
