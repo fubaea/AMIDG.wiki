@@ -87,7 +87,10 @@ Com a utilização de hardware para orientação espacial....::pesquisando
 
 ### Foco em deficiêntes visuais, Cegos ###
 
-* Impressora de Braille ::pesquisando...
+* Impressora de Braille :
+ Braile é um sistema de linguagem utilizada por pessoas com deficiência visual, consiste em 64 símbolos, que são resultados da combinação de 6 pontos em relevo que são colocados em duas colunas de três pontos cada. 
+ A impressora Braille imprime os pontos em relevo em uma folha mais consistente que a que utilizamos para uma impressão normal. São muito menos acessíveis por seu alto preço no mercado.
+
 * Scanner de Texto ::pesquisando...
 
 
