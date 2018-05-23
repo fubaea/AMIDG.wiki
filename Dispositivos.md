@@ -81,7 +81,7 @@ Analisar:
 
 [Sensor-Based Assistive Devices for Visually-Impaired People](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5375851/)
 
-[Apps and Devices)(http://disabilityhorizons.com/2018/01/top-assistive-technology-and-apps-for-people-with-sight-loss/)
+[Apps and Devices](http://disabilityhorizons.com/2018/01/top-assistive-technology-and-apps-for-people-with-sight-loss/)
 
 Com a utilização de hardware para orientação espacial....::pesquisando
 
@@ -99,7 +99,7 @@ Com a utilização de hardware para orientação espacial....::pesquisando
 
 Temos alguns dispositivos voltados para esse público, que possibilitam ou facilitam o acesso a computadores através de interfaces própriamente desenvolvidas.
 
-É importante conhecer esses dispositivos para que no desenvolvimento de software e aplicativos, seja para público geral ou específico, possamos considerar a operabilidade utilizando esses periféricos. Dessa forma podemos criar interfaces de software adequadas, ou desenvolver Drivers e sistemas inclusivos.
+É importante conhecer esses dispositivos para que no desenvolvimento de software e aplicativos, seja para público geral ou específico, possamos considerar a operabilidade utilizando esses periféricos. Dessa forma podemos criar interfaces de software adequadas, ou desenvolver Drivers e sistemas inclusivos. Devemos considerar a dificuldade da operação desses dispositivos e facilitar o máximo o acesso a ações e informações do sistema, bem como o tempo necessário para que essas ações sejam acessadas.
 
 _Equipamentos de entrada e saída (síntese de voz, Braille), auxílios alternativos de acesso (ponteiras de cabeça, de luz), teclados modificados ou alternativos, acionadores, softwares especiais (de reconhecimento de voz, etc.), que permitem as pessoas com deficiência a usarem o computador._  [www.assistiva.com.br](http://www.assistiva.com.br/tassistiva.html)
 
