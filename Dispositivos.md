@@ -95,6 +95,13 @@ Com a utilização de hardware para orientação espacial....::pesquisando
 
 * Leitores ::pesquisando...
 
+### Foco em deficiêntes físicos ou mobilidade reduzida ###
+
+
+**Links para empresas (fornecedores)**
+
+[Tecla (Canadá)](https://gettecla.com)
+
 
 
 ## Software Drivers ##
