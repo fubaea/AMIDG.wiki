@@ -6,3 +6,7 @@ Pelas contribuições na elaboração deste documento.
 ### Co-Autores:
 
 [Leonardo Germano Roese](https://www.github.com/leonardoroese)
+
+[Gabriel Silva](https://github.com/dclxvi98)
+
+[Sarah Carolina Furucho Silva](http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8139506T3) 
