@@ -124,6 +124,8 @@ Aciondores pedal ou Foot Switches são muito utilizados por portadores de defici
 
 ![Foot Switch](http://www.fentek-ind.com/images/afp30a.jpg)
 
+[Produto da Fentek](http://www.fentek-ind.com/triple_foot_switch.htm#.WwWNGBxv_VM) 
+
 **Trackball - Rollerbal***
 
 Vale mencionar que o mouse é um periférico de interface muito utilizado e a maioria das aplicações de sistemas operacionais de computadores são desenvolvidos para essa interface. Para deficiêntes utilizar o mouse muitas vezes é tarefa difícil ou impossível, para isso existe alternativas como trackballs ou rollerballs disponíveis no mercado.
@@ -139,7 +141,7 @@ Alguns desses dispositivos permitem a ligação de botões (swithes) alternativo
 
 
 
-[Produto da Fentek](http://www.fentek-ind.com/triple_foot_switch.htm#.WwWNGBxv_VM) 
+
 
 
 **Links para empresas (fornecedores)**
