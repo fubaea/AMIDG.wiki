@@ -77,11 +77,11 @@ recodificadas inúmeras vezes até que sejam bloqueadas.
 
 Analisar:
 
-[https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6838194](Activity Recognition with Smartphone Sensors)
+[Activity Recognition with Smartphone Sensors](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6838194)
 
-[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5375851/](Sensor-Based Assistive Devices for Visually-Impaired People)
+[Sensor-Based Assistive Devices for Visually-Impaired People](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5375851/)
 
-[http://disabilityhorizons.com/2018/01/top-assistive-technology-and-apps-for-people-with-sight-loss/](Apps and Devices)
+[Apps and Devices)(http://disabilityhorizons.com/2018/01/top-assistive-technology-and-apps-for-people-with-sight-loss/)
 
 Com a utilização de hardware para orientação espacial....::pesquisando
 
