@@ -113,6 +113,14 @@ Acionadores sensíveis. Tem como objetivo substituir o clique do mouse através 
 
 As telas sensíveis se popularizaram com o advento dos smartphones, tablet, quioques, entre outros. A utilização desse dispositivo permite extrema flexibilidade na criação de interfaces, cabe ao software capturar os toques e implementar as ações dado movimento realizado. Existem equipamentos multi-toques (possibilita captura de multiplos toques e posições simultaneamente) e mono toque (apenas um por vez).
 
+**Acionadores Pedal - Foot Switch**
+
+Aciondores pedal ou Foot Switches são muito utilizados por portadores de deficiência física, pessoas com restrições de mobilidade nos membros superiores. São interfaces que podem ser conectadas a outros dispositivos, computadores, smartphones para executar ações utilizando os membros inferiores. Encontramos diversos tipos com 2,3 ou múltiplos acionadores(botões), coloridos, com design maior ou menor. A exemplo:
+
+![Foot Switch](http://www.fentek-ind.com/images/afp30a.jpg)
+
+[Produto da Fentek](http://www.fentek-ind.com/triple_foot_switch.htm#.WwWNGBxv_VM) 
+
 
 **Links para empresas (fornecedores)**
 
