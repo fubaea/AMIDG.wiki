@@ -99,6 +99,8 @@ Com a utilização de hardware para orientação espacial....::pesquisando
 
 Temos alguns dispositivos voltados para esse público, que possibilitam ou facilitam o acesso a computadores através de interfaces própriamente desenvolvidas.
 
+É importante conhecer esses dispositivos para que no desenvolvimento de software e aplicativos, seja para público geral ou específico, possamos considerar a operabilidade utilizando esses periféricos. Dessa forma podemos criar interfaces de software adequadas, ou desenvolver Drivers e sistemas inclusivos.
+
 _Equipamentos de entrada e saída (síntese de voz, Braille), auxílios alternativos de acesso (ponteiras de cabeça, de luz), teclados modificados ou alternativos, acionadores, softwares especiais (de reconhecimento de voz, etc.), que permitem as pessoas com deficiência a usarem o computador._  [www.assistiva.com.br](http://www.assistiva.com.br/tassistiva.html)
 
 **Microlight Switch (Acionador)**
