@@ -94,7 +94,7 @@ Existe uma grande demanda por uma maneira de pessoas com deficiências visuais r
 
 O preço dos displays de braille variam de $1,300 - $15,000 dependendo da quantidade de caracteres apresentados por vez. Porém em 2011, Kavin Caray desenvolveu um display simplificado, produzido pela Orbit Research. Este veio com a promessa de reduzir o custo dos displays em ate 90%, o novo dispositivo utiliza um teclado comum para entrada de texto e navegação e os usuários com smartphones podem conctectar-se via bluetooth (artigo completo: [perkins.org](http://www.perkins.org/stories/a-low-cost-revolution-in-refreshable-braille)).
 	
-Esta Tecnologia também está disponível em formatos de relógios, neste o display onde são geradas as palavras em braille é menor, porém mais prático e cômodo, uma vez que o display se encontra no pulso do usuário e pode ser usado a qualquer momento(artigo completo: [researchgate.net](https://www.researchgate.net/publication/280344624_A_Wristwatch-Shaped_Wireless_Refreshable_Braille_Display_Which_Realizes_Augmented_Mobile_Access_for_Blind_Persons?_sg=hTEACk0J4RQMvaHN8HYWBPMo07jx90Wy-1JWODdltaOTx5oTZBHM76L7C9AJ16mkYooSYy11Mg)).
+Esta Tecnologia também está disponível em formatos de relógios, neste o display onde são geradas as palavras em braille é menor, porém mais prático e cômodo, uma vez que o display se encontra no pulso do usuário e pode ser usado a qualquer momento (artigo completo: [researchgate.net](https://www.researchgate.net/publication/280344624_A_Wristwatch-Shaped_Wireless_Refreshable_Braille_Display_Which_Realizes_Augmented_Mobile_Access_for_Blind_Persons?_sg=hTEACk0J4RQMvaHN8HYWBPMo07jx90Wy-1JWODdltaOTx5oTZBHM76L7C9AJ16mkYooSYy11Mg)).
 
 
 ##### Mais referências: 
