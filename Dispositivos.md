@@ -86,6 +86,20 @@ Analisar:
 Com a utilização de hardware para orientação espacial....::pesquisando
 
 ### Deficiência visual/cegueira ###
+Existe uma grande demanda por uma maneira de pessoas com deficiências visuais receberem informações a qualquer momento e em qualquer lugar, neste tópico veremos algumas tecnologias que tem como objetivo tornar isto possível.
+
+* #### Display Braille Atualizável: 
+
+ São dispositivos que utilizam pinos controlados eletronicamente para gerar braille apartir das informações exibidas em telas de computadores, smartphones ou pen drives, deste modo os usuários tem acesso a versões escritas em braille de seus livros eletrônicos ou mensagens de texto. Os pinos mudam constantemente conforme o cursor controlado pelo usuário ( seja utilizando mouse, teclas de comando, etc.) se movimenta pela tela. O display braille possui mais vantagens do que um leitor sintético, pois permite ao usuário contato direto com as informações lidas, seu formato, espaçamento, ortografia e é silencioso.
+
+O preço dos displays de braille variam de $1,300 - $15,000 dependendo da quantidade de caracteres apresentados por vez. Porém em 2011, Kavin Caray desenvolveu um display simplificado, produzido pela Orbit Research. Este veio com a promessa de reduzir o custo dos displays em ate 90%, o novo dispositivo utiliza um teclado comum para entrada de texto e navegação e os usuários com smartphones podem conctectar-se via bluetooth (artigo completo: [perkins.org](http://www.perkins.org/stories/a-low-cost-revolution-in-refreshable-braille)).
+	
+Esta Tecnologia também está disponível em formatos de relógios, neste o display onde são geradas as palavras em braille é menor, porém mais prático e cômodo, uma vez que o display se encontra no pulso do usuário e pode ser usado a qualquer momento(artigo completo: [researchgate.net](https://www.researchgate.net/publication/280344624_A_Wristwatch-Shaped_Wireless_Refreshable_Braille_Display_Which_Realizes_Augmented_Mobile_Access_for_Blind_Persons?_sg=hTEACk0J4RQMvaHN8HYWBPMo07jx90Wy-1JWODdltaOTx5oTZBHM76L7C9AJ16mkYooSYy11Mg)).
+
+
+##### Mais referências: 
+[http://www.perkinselearning.org](http://www.perkinselearning.org/technology/curriculum/refreshable-braille-display-ipad-ios-8)                                                                                                      
+[http://www.afb.org](http://www.afb.org/prodBrowseCatResults.aspx?CatID=43)
 
 * Impressora Braille:
  Braile é um sistema de linguagem utilizada por pessoas com deficiência visual, consiste em 64 símbolos, que são resultados da combinação de 6 pontos em relevo que são colocados em duas colunas de três pontos cada. 
