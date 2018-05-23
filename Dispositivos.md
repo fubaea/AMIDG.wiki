@@ -138,20 +138,6 @@ Alguns desses dispositivos permitem a ligação de botões (swithes) alternativo
 [Na Infogrip](https://www.infogrip.com/kidtrac.html)
 
 
-
-
-
-
-
-
-
-**Links para empresas (fornecedores)**
-
-[Tecla (Canadá)](https://gettecla.com)
-
-[AbleNet Inc (EUA)](https://www.ablenetinc.com/)
-
-
 ## Software Drivers ##
 
 * ### **Assistive Touch:**
