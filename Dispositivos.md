@@ -109,6 +109,9 @@ Acionadores sensíveis. Tem como objetivo substituir o clique do mouse através 
 
 [Produto da Tecla](https://gettecla.com/collections/switches)
 
+**Touchscreen - Tela sensível ao toque**
+
+As telas sensíveis se popularizaram com o advento dos smartphones, tablet, quioques, entre outros. A utilização desse dispositivo permite extrema flexibilidade na criação de interfaces, cabe ao software capturar os toques e implementar as ações dado movimento realizado. Existem equipamentos multi-toques (possibilita captura de multiplos toques e posições simultaneamente) e mono toque (apenas um por vez).
 
 
 **Links para empresas (fornecedores)**
