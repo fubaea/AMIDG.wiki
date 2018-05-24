@@ -73,7 +73,20 @@ uma vez que são bloqueadas elas não podem ser desbloqueadas, porém é importa
 que os processos de codificação e bloqueio são duas ações diferentes e as tags podem ser
 recodificadas inúmeras vezes até que sejam bloqueadas.
 
-* Orientação (bússola, altímetro, GPS)
+#### Sensores de orientação (bússola, altímetro, GPS, giroscópio, acelerômetro)
+1. ##### Acelerômetros: 
+são pequenos dispositivos eletromagnéticos usados para medir forças de aceleração em três eixos diferentes, estes calculam desde forças estáticas, como a gravidade, até movimentos casuais e vibrações. Com os resultados obtidos o sensor pode oferecer informações para variados tipos de apps que podem utilizá-las em diferentes tarefas, desde aplicativos que calculam onde o celular está apontando por meio da força gravitacional em seus eixos para que possam exibir as constelações corretas, até mesmo mêmbros artificiais mecânicos, onde muitos de seus dispositivos utilizam do cálculo força de aceleração aplicada no sensor para ajudar na movimentação.
+	
+O sensor possue diversos componentes e podem ser comprados separadamente, porém a maioria dos dispositivos já os possuem integrados e podem ser acessados por meio do software ou sistema operacional utilizado.
+
+A maioria dos acelerômetros possuem dois eixos para determinar a maior parte dos movimentos bi-dimensionais e outro para movimentos tridimensionais.
+
+![](https://docs-assets.developer.apple.com/published/59c1c577a1/device_axes_449ad38a-bd16-4f1b-bf08-975ec8c66fbc.jpg
+)
+###### Referências:
+[https://www.livescience.com](https://www.livescience.com/40102-accelerometers.html)
+
+[http://www.rotoview.com](http://www.rotoview.com/accelerometer.htm)
 
 Analisar:
 
