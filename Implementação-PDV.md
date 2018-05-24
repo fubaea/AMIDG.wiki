@@ -6,7 +6,18 @@ Temos dentro desse cenário dois públicos principais a serem considerados, quem
 
 ## Cegueira
 
-Nesse caso o apelo maior é para a utilização de áudio, recursos vibratórios e naveção por meio de periféricos (joystics/controles) e gestos (touch).
+Nesse caso o apelo maior é para a utilização de áudio, recursos vibratórios e naveção por meio de periféricos (joystics/controles) e gestos (touch). 
 
 
 ## Deficiência Visual
+
+**Filtros de cor (daltonismo)**
+
+Protanopia
+
+Deuteranopia
+
+Tritanopia
+
+Monocromia
+
