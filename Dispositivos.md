@@ -123,11 +123,11 @@ Esse dispositivo escaneia o documento posicionado em sua lente e então consegue
 
 Outra forma mais simples de conseguir esse resultado é por meio de aplicativos de smartfone que escaneiam o texto por meio da câmera, mas a eficiência de tais aplicativos não é tão alta quando de um scanner de texto.
 
-
-
 [http://jogandoascegas.com.br](http://jogandoascegas.com.br/slep-aplicativo-transforma-seu-celular-em-um-scanner-e-le-textos-impressos/)
                                                                                           
 [http://www.livroacessivel.org](http://www.livroacessivel.org/blog/scanner-a-salvacao-da-leitura-das-pessoas-com-deficiencia-visual/)
+
+Alguns equipamentos possuem independência de operação outros dependem de conexão com um PC. Através de conexões USB, Serial, ou proprietárias é possível em alguns casos interceptar os dados e utilizar esses dispositivos em conjunto com o desenvolvimento de aplicativos.
 
 
 ### Foco em deficiêntes auditivos, Surdos ###
