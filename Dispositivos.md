@@ -91,17 +91,21 @@ A maioria dos acelerômetros possuem dois eixos para determinar a maior parte do
 
 2. ##### Giroscópio:
 
-Dentro dos smartphones os giroscópios não possuem rodas e alavancas como os tradicionais, estes são chamados MEMS (Micro-Eletro-Mechanical Systems) que possuem o mesmo conceito, porém em uma versão menor para caber nos dispositivos. 
- 
-Os sensores de giroscópio e acelerômetros são os mais comuns entre os smartpones e podem ser confundidos, porém apesar de os dois levarem em conta a gravidade o accelerômetro é capaz apenas de calcular a orientação de um dispositivo parado, caso ele esteja em queda livre a sua aceleração será zero, já o giroscópio mdede a taxa de rotação em torno de um determinado eixo, deste modo o resultado será diferente de zero.
+Os giroscópios são dispositivos usados principalmente para navegação e medição da velocidade angular. Assim como os acelerômetros, os giroscópios podem possuir até 3 eixos e se combinados, os dois sensores juntos, oferecem um sistema de rastreamento de 6 DoF (Degree-of-Freedom).
+
+Os sensores de giroscópio e acelerômetros são os mais comuns entre os smartphones e podem ser confundidos, porém apesar de os dois levarem em conta a gravidade o acelerômetro é capaz apenas de calcular a orientação de um dispositivo parado, caso ele esteja em queda livre a sua aceleração será zero, já o giroscópio mede a taxa de rotação em torno de um determinado eixo, deste modo o resultado será diferente de zero.
+
+Dentro dos smartphones os giroscópios não possuem rodas e alavancas como os tradicionais, estes são chamados MEMS (Micro-Eletro-Mechanical Systems) que possuem o mesmo conceito, porém em uma versão menor para caber nos dispositivos.
 
 ![](https://i.ytimg.com/vi/NtMTQTzm5SY/hqdefault.jpg)
 
 ##### Referências
 
-[https://fieldguide.gizmodo.com](https://fieldguide.gizmodo.com/all-the-sensors-in-your-smartphone-and-how-they-work-1797121002)
+[http://www.differencebetween.info](http://www.differencebetween.info/difference-between-gyroscope-and-accelerometer)
 
-[https://fieldguide.gizmodo.com](https://fieldguide.gizmodo.com/all-the-sensors-in-your-smartphone-and-how-they-work-1797121002)
+[http://www.differencebetween.net](http://www.differencebetween.net/technology/difference-between-gyroscope-and-accelerometer/)
+
+[http://sensorwiki.org](http://sensorwiki.org/doku.php/sensors/gyroscope)
 
 Analisar:
 
