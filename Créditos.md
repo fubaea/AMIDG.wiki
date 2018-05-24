@@ -9,6 +9,6 @@ Pelas contribuições na elaboração deste documento.
 
 [Sarah Carolina Furucho Silva](http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8139506T3) 
 
-[Gabriel Silva](https://github.com/dclxvi98)
+[Gabriel José da Silva](https://github.com/dclxvi98)
 
-[Eugênio Maria](https://github.com/EugenioMaria)
+[Eugênio Veras Maria](https://github.com/EugenioMaria)
