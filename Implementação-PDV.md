@@ -4,9 +4,9 @@ Desenvolvimento inclusivo de interfaces para deficiente visual e cegos exige uma
 
 Temos dentro desse cenário dois públicos principais a serem considerados, quem possui deficiência visual, baixa visão ou cegueira total.
 
+## Cegueira
 
-### Botões
+Nesse caso o apelo maior é para a utilização de áudio, recursos vibratórios e naveção por meio de periféricos (joystics/controles) e gestos (touch).
 
-Botões devem ter contraste.....
 
-#### Como definir contrastes corretamente.
+## Deficiência Visual
