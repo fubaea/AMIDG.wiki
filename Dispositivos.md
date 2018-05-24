@@ -86,35 +86,41 @@ Analisar:
 Com a utilização de hardware para orientação espacial....::pesquisando
 
 ### Deficiência visual/cegueira ###
+
 Existe uma grande demanda por uma maneira de pessoas com deficiências visuais receberem informações a qualquer momento e em qualquer lugar, neste tópico veremos algumas tecnologias que tem como objetivo tornar isto possível.
 
-* #### Display Braille Atualizável: 
+Braille é um sistema de linguagem utilizada por pessoas com deficiência visual, consiste em 64 símbolos, que são resultados da combinação de 6 pontos em relevo que são colocados em duas colunas de três pontos cada. Existem dispositivos de conversão integrados a aplicativos que possibilitam aos cegos e deficiêntes fazer uso da linguagem.
 
- São dispositivos que utilizam pinos controlados eletronicamente para gerar braille apartir das informações exibidas em telas de computadores, smartphones ou pen drives, deste modo os usuários tem acesso a versões escritas em braille de seus livros eletrônicos ou mensagens de texto. Os pinos mudam constantemente conforme o cursor controlado pelo usuário ( seja utilizando mouse, teclas de comando, etc.) se movimenta pela tela. O display braille possui mais vantagens do que um leitor sintético, pois permite ao usuário contato direto com as informações lidas, seu formato, espaçamento, ortografia e é silencioso.
+[https://pt.wikipedia.org](https://pt.wikipedia.org/wiki/Braille)       
+
+**Display Braille Atualizável**
+
+São dispositivos que utilizam pinos controlados eletronicamente para gerar braille apartir das informações exibidas em telas de computadores, smartphones ou pen drives, deste modo os usuários tem acesso a versões escritas em braille de seus livros eletrônicos ou mensagens de texto. Os pinos mudam constantemente conforme o cursor controlado pelo usuário ( seja utilizando mouse, teclas de comando, etc.) se movimenta pela tela. O display braille possui mais vantagens do que um leitor sintético, pois permite ao usuário contato direto com as informações lidas, seu formato, espaçamento, ortografia e é silencioso.
 
 O preço dos displays de braille variam de $1,300 - $15,000 dependendo da quantidade de caracteres apresentados por vez. Porém em 2011, Kavin Caray desenvolveu um display simplificado, produzido pela Orbit Research. Este veio com a promessa de reduzir o custo dos displays em ate 90%, o novo dispositivo utiliza um teclado comum para entrada de texto e navegação e os usuários com smartphones podem conctectar-se via bluetooth (artigo completo: [perkins.org](http://www.perkins.org/stories/a-low-cost-revolution-in-refreshable-braille)).
 	
 Esta Tecnologia também está disponível em formatos de relógios, neste o display onde são geradas as palavras em braille é menor, porém mais prático e cômodo, uma vez que o display se encontra no pulso do usuário e pode ser usado a qualquer momento (artigo completo: [researchgate.net](https://www.researchgate.net/publication/280344624_A_Wristwatch-Shaped_Wireless_Refreshable_Braille_Display_Which_Realizes_Augmented_Mobile_Access_for_Blind_Persons?_sg=hTEACk0J4RQMvaHN8HYWBPMo07jx90Wy-1JWODdltaOTx5oTZBHM76L7C9AJ16mkYooSYy11Mg)).
 
-
-##### Mais referências: 
-[http://www.perkinselearning.org](http://www.perkinselearning.org/technology/curriculum/refreshable-braille-display-ipad-ios-8)                                                                                                      
+[http://www.perkinselearning.org](http://www.perkinselearning.org/technology/curriculum/refreshable-braille-display-ipad-ios-8)   
+                                                                                                   
 [http://www.afb.org](http://www.afb.org/prodBrowseCatResults.aspx?CatID=43)
 
-* #### Impressora Braille:
-Braile é um sistema de linguagem utilizada por pessoas com deficiência visual, consiste em 64 símbolos, que são resultados da combinação de 6 pontos em relevo que são colocados em duas colunas de três pontos cada. 
- A impressora Braille imprime os pontos em relevo em uma folha mais consistente que a que utilizamos para uma impressão normal. São muito menos acessíveis por seu alto preço no mercado.
+**Impressora Braille**
 
-##### Mais referências: 
-[https://pt.wikipedia.org](https://pt.wikipedia.org/wiki/Braille)                                                                                                      
-[https://pt.wikipedia.org](https://pt.wikipedia.org/wiki/Tecnologia_assistiva)
+ A impressora Braille imprime os pontos em relevo em uma folha mais consistente que a que utilizamos para uma impressão normal. São muito menos acessíveis por seu alto preço no mercado. Geralmente são conectadas aos computadores por porta de impressão, usb, serial. Possuem drivers espessíficos para sistemas operacionais, para desenvolver aplicações que utilizem e controlem esses dispositivos diretamente é necessário entrar em contato com fabricantes em busca de manuais de integração e materiais.
 
-* #### Scanner de Texto : 
+![Impressora](https://www.tecnovisao.net/tecnovisao/public/ecommerce/produtos/_20140303171332.jpg)
+                                                                                              
+[Impressora Braille - Index](https://www.tecnovisao.net/tecnovisao/produtos/detalhes/cod/15)
+
+**Scanner de Texto**
+
 Esse dispositivo escaneia o documento posicionado em sua lente e então consegue separar o texto da imagem, por meio de softwares de reconhecimento ótico de caracteres (O.C.R), criando um arquivo onde um leitor de tela consegue ler em voz alta o texto. Por meio dessa tecnologia as pessoas com deficiência visual podem escolher livros e digitalizá-los de forma autônoma, obtendo informação da fonte original.
- Uma forma mais simples de conseguir esse resultado é por meio de aplicativos de smartfone que escaneiam o texto por meio da câmera, mas a eficiência de tais aplicativos não é tão alta quando de um scanner de texto. 
 
-##### Mais referências: 
-[http://jogandoascegas.com.br](http://jogandoascegas.com.br/slep-aplicativo-transforma-seu-celular-em-um-scanner-e-le-textos-impressos/)                                                                                                      
+Uma forma mais simples de conseguir esse resultado é por meio de aplicativos de smartfone que escaneiam o texto por meio da câmera, mas a eficiência de tais aplicativos não é tão alta quando de um scanner de texto.
+
+[http://jogandoascegas.com.br](http://jogandoascegas.com.br/slep-aplicativo-transforma-seu-celular-em-um-scanner-e-le-textos-impressos/)
+                                                                                          
 [http://www.livroacessivel.org](http://www.livroacessivel.org/blog/scanner-a-salvacao-da-leitura-das-pessoas-com-deficiencia-visual/)
 
 
