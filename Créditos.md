@@ -7,6 +7,8 @@ Pelas contribuições na elaboração deste documento.
 
 [Leonardo Germano Roese](https://www.github.com/leonardoroese)
 
+[Sarah Carolina Furucho Silva](http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8139506T3) 
+
 [Gabriel Silva](https://github.com/dclxvi98)
 
-[Sarah Carolina Furucho Silva](http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8139506T3) 
+[Eugênio Maria](https://github.com/EugenioMaria)
