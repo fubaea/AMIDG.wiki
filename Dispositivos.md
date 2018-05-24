@@ -74,6 +74,7 @@ que os processos de codificação e bloqueio são duas ações diferentes e as t
 recodificadas inúmeras vezes até que sejam bloqueadas.
 
 #### Sensores de orientação (bússola, altímetro, GPS, giroscópio, acelerômetro)
+
 1. ##### Acelerômetros: 
 são pequenos dispositivos eletromagnéticos usados para medir forças de aceleração em três eixos diferentes, estes calculam desde forças estáticas, como a gravidade, até movimentos casuais e vibrações. Com os resultados obtidos o sensor pode oferecer informações para variados tipos de apps que podem utilizá-las em diferentes tarefas, desde aplicativos que calculam onde o celular está apontando por meio da força gravitacional em seus eixos para que possam exibir as constelações corretas, até mesmo mêmbros artificiais mecânicos, onde muitos de seus dispositivos utilizam do cálculo força de aceleração aplicada no sensor para ajudar na movimentação.
 	
@@ -87,6 +88,20 @@ A maioria dos acelerômetros possuem dois eixos para determinar a maior parte do
 [https://www.livescience.com](https://www.livescience.com/40102-accelerometers.html)
 
 [http://www.rotoview.com](http://www.rotoview.com/accelerometer.htm)
+
+2. ##### Giroscópio:
+
+Dentro dos smartphones os giroscópios não possuem rodas e alavancas como os tradicionais, estes são chamados MEMS (Micro-Eletro-Mechanical Systems) que possuem o mesmo conceito, porém em uma versão menor para caber nos dispositivos. 
+ 
+Os sensores de giroscópio e acelerômetros são os mais comuns entre os smartpones e podem ser confundidos, porém apesar de os dois levarem em conta a gravidade o accelerômetro é capaz apenas de calcular a orientação de um dispositivo parado, caso ele esteja em queda livre a sua aceleração será zero, já o giroscópio mdede a taxa de rotação em torno de um determinado eixo, deste modo o resultado será diferente de zero.
+
+![](https://i.ytimg.com/vi/NtMTQTzm5SY/hqdefault.jpg)
+
+##### Referências
+
+[https://fieldguide.gizmodo.com](https://fieldguide.gizmodo.com/all-the-sensors-in-your-smartphone-and-how-they-work-1797121002)
+
+[https://fieldguide.gizmodo.com](https://fieldguide.gizmodo.com/all-the-sensors-in-your-smartphone-and-how-they-work-1797121002)
 
 Analisar:
 
