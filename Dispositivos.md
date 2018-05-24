@@ -111,13 +111,19 @@ Esta Tecnologia também está disponível em formatos de relógios, neste o disp
 
 ![Impressora](https://www.tecnovisao.net/tecnovisao/public/ecommerce/produtos/_20140303171332.jpg)
                                                                                               
-[Impressora Braille - Index](https://www.tecnovisao.net/tecnovisao/produtos/detalhes/cod/15)
+[Impressora Braille Index - Tecnovisão](https://www.tecnovisao.net/tecnovisao/produtos/detalhes/cod/15)
 
 **Scanner de Texto**
 
 Esse dispositivo escaneia o documento posicionado em sua lente e então consegue separar o texto da imagem, por meio de softwares de reconhecimento ótico de caracteres (O.C.R), criando um arquivo onde um leitor de tela consegue ler em voz alta o texto. Por meio dessa tecnologia as pessoas com deficiência visual podem escolher livros e digitalizá-los de forma autônoma, obtendo informação da fonte original.
 
-Uma forma mais simples de conseguir esse resultado é por meio de aplicativos de smartfone que escaneiam o texto por meio da câmera, mas a eficiência de tais aplicativos não é tão alta quando de um scanner de texto.
+![Scanner](https://www.tecnovisao.net/tecnovisao/public/ecommerce/produtos/_20180327151528.jpg)
+
+[Scanner de Texto Eary Reader - Tecnovisão](https://www.tecnovisao.net/tecnovisao/produtos/detalhes/cod/83)
+
+Outra forma mais simples de conseguir esse resultado é por meio de aplicativos de smartfone que escaneiam o texto por meio da câmera, mas a eficiência de tais aplicativos não é tão alta quando de um scanner de texto.
+
+
 
 [http://jogandoascegas.com.br](http://jogandoascegas.com.br/slep-aplicativo-transforma-seu-celular-em-um-scanner-e-le-textos-impressos/)
                                                                                           
