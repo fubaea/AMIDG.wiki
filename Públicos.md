@@ -14,3 +14,4 @@ PDF - Deficiência Física
 
 PDM - Deficiência Múltipla
 
+![https://github.com/fubaea/AMIDG/blob/master/Working%20towards%20SMART%20Goals%20Mind%20Map%20(2).jpg]
