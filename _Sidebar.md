@@ -12,7 +12,7 @@
 * PTGD - Transtorno Global de Desenvolvimento
 * PDA - Deficiência Auditiva
 * [PDV - Deficiência Visual](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o-PDV)
-* PDF - Deficiência Física
+* [PDF - Deficiência Física](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o-PDF)
 * PDM - Deficiência Múltipla
 
 [Créditos](https://github.com/fubaea/AMIDG/wiki/Cr%C3%A9ditos)
