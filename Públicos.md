@@ -9,6 +9,7 @@ Para desenvolver interfaces universais, é necessário uma atenção específica
 Na imagem temos uma representação de mapa mental que trata de necessidades específicas _setorizando_ os grupos em público alvo:
 
 ![midmap](https://github.com/fubaea/AMIDG/blob/master/Working%20towards%20SMART%20Goals%20Mind%20Map%20(2).jpg)
+Imagem cedida por [Sarah Carolina Furucho Silva](http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8139506T3) 
 
 No desenvolvimento de sistemas, para cada público há necessidade de transmitir a informação e interagir de formas específicas, contando com hardware, software e conteúdo.
 
