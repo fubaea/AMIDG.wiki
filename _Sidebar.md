@@ -9,7 +9,7 @@
 [Implementação](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o)
 * [Considerações](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o---Considera%C3%A7%C3%B5es)
 * PG - Público Geral 
-* PTGD - Transtorno Global de Desenvolvimento
+* [PTGD - Transtorno Global de Desenvolvimento](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o-PTGD)
 * [PDA - Deficiência Auditiva](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o-PDA)
 * [PDV - Deficiência Visual](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o-PDV)
 * [PDF - Deficiência Física](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o-PDF)
