@@ -6,7 +6,12 @@ Acontece que "geral" não deve ser confundido com "maioria" e sim que envolve a 
 
 Para desenvolver interfaces universais, é necessário uma atenção específica em certos pontos, dadas as necessidades de cada grupo. Vamos abordar esses pontos de acordo com os grupos.
 
-Na imagem temos uma representação de mapa mental que trata de necessidades específicas _setorizando_ os grupos:
+Na imagem temos uma representação de mapa mental que trata de necessidades específicas _setorizando_ os grupos em público alvo:
 
 ![midmap](https://github.com/fubaea/AMIDG/blob/master/Working%20towards%20SMART%20Goals%20Mind%20Map%20(2).jpg)
+
+No desenvolvimento de sistemas, para cada público há necessidade de transmitir a informação e interagir de formas específicas, contando com hardware, software e conteúdo.
+
+Nosso foco é trabalhar interfaces homem-máquina, iremos abordar a questão do conteúdo quando for objeto da concepção de interface, porém, alguns públicos dependem muito da interface para acessar a informação, que são:
+
 
