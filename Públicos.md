@@ -14,12 +14,12 @@ No desenvolvimento de sistemas, para cada público há necessidade de transmitir
 
 Nosso foco é trabalhar interfaces homem-máquina, iremos abordar a questão do conteúdo quando for objeto da concepção de interface, porém, alguns públicos dependem muito da interface para acessar a informação, que são:
 
-PTGD - Transtorno Global de Desenvolvimento
+## PTGD - Transtorno Global de Desenvolvimento
 
-PDA - Deficiência Auditiva
+## PDA - Deficiência Auditiva
 
-PDV - Deficiência Visual
+## PDV - Deficiência Visual
 
-PDF - Deficiência Física
+## PDF - Deficiência Física
 
-PDM - Deficiência Múltipla
+## PDM - Deficiência Múltipla
