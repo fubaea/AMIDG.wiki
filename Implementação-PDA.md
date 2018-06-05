@@ -2,7 +2,6 @@
 
 
 Dados do Instituto Brasileiro de Geografia e Estatística (IBGE) mostram que cerca de 9,7 milhões de pessoas declararam ter deficiência auditiva em 2010, ou seja 5,1% da população brasileira. Em 2015, uma pesquisa feita pela Organização Mundial da Saúde (OMS), constatou que 28 milhões de pessoas tem surdez no Brasil, ou seja, 14% da população brasileira, e 10% da população mundial tem alguma perda auditiva. 
-
 	A pouco tempo atrás se achava que deficiência auditiva vinha acompanhada com algum deficit intelectual, com o tempo descobriu-se que esse fato se dava por um menor estimulo na educação dessas pessoas. Foi então surgindo uma nova visão na Europa, onde pessoas com deficiência auditiva poderiam aprender por meio de linguagem de sinais. Essa educação ficou marcada por Eduard Huet, um francês surdo que se formou como professor no Instituto Nacional de Surdos de Paris e foi diretor do Instituto de Surdos de Bourges. Em 1857 Huet foi chamado por Dom Pedro II para fundar a primeira escola para surdos do país, o Imperial Instituto de Surdos Mudos, que daqui alguns anos iria se chamar Instituto Nacional de Educação de Surdos (INES), junto com o INES foi criado a Linguagem Brasileira de Sinais(LIBRAS), que em 2002 foi reconhecida como segunda língua oficial brasileira.
 
 	Existem três tipos de perde auditiva:
