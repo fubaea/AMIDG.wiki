@@ -4,7 +4,7 @@ Nesta seção abordaremos algumas questões quanto a implementação de interfac
 
 São diversas considerações que são levadas em conta, não apenas estética e layout, a organização da informação e o conteúdo deve ser preparados de forma a facilitar o acesso e interação entre o usuário e o sistema. Algumas particularidades existem em cada tipo de deficiencia, contamos com hardware de apoio conectados, por exemplo, para movimentar um cursor, ou executar alguma ação, e essa ação o informação deve estar disponível da melhor forma possível.
 
-	A deficiência física é a segunda deficiência mais relatada no Censo Demográfico de 2010 feito pelo Instituto Brasileiro de Geografia e Estatística (IBGE) em 2010. São mais de 13,2 milhões de pessoas com algum grau dessa deficiência, número equivalente a 7% dos brasileiros. 
+A deficiência física é a segunda deficiência mais relatada no Censo Demográfico de 2010 feito pelo Instituto Brasileiro de Geografia e Estatística (IBGE) em 2010. São mais de 13,2 milhões de pessoas com algum grau dessa deficiência, número equivalente a 7% dos brasileiros. 
 	Segundo a Lei n° 10.690 de 10 de junho de 2003:
 “Pessoa portadora de deficiência física aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentando-se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, amputação ou ausência de membro, paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções.” 
 
