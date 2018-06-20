@@ -24,3 +24,7 @@ Perda Auditiva Moderada (41 a 70 dBNA): A pessoa já não ouve conversas em tom 
 Perda Auditiva Severa (71 a 90 dBNA): Poucos sons podem ser entendidos, o uso de aparelhos auditivos é quase essencial, além de que muitas pessoas com essa perda usam leitura labial e até linguagem de sinais para (LIBRAS) ter uma melhor comunicação.
 
 Perda Auditiva Profunda(Maior que 91 dBNA): Sons muito fortes são perceptíveis, mas sem aparelhos auditivos a comunicação verbal não é mais possível, com essa perda a utilização de LIBRAS e leitura labial é muito utilizada.
+
+#Interfaces para deficiente auditivo
+
+O desenvolvimento inclusivo de interfaces para deficientes auditivos e surdos não exige, na maioria das vezes, tanta mudança na concepção inicial, pois se o conteúdo for somente de textos e imagens não é necessária alteração. Vídeos devem ter interprete de Libras ou legenda. Devemos tomar cuidado no método utilizado para chamar a atenção desse usuário, avisos sonoros não adiantarão. 
