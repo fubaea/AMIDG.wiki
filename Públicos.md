@@ -23,4 +23,12 @@ Nosso foco é trabalhar interfaces homem-máquina, iremos abordar a questão do 
 
 ### PDF - Deficiência Física
 
+Público ou pessoa com com deficiência física muitas vezes possui impedimentos na utilização de interfaces atuais de sistemas e aplicativos. As interfaces prevêem a interação táctil como gatilho de ações através de telas de toque, mouses, teclados. 
+
+Em alguns casos há impossibilidade desse contato físico com a interface de modo tradicional, sendo necessária a adoção de componentes periféricos para auxiliar as ações. Veja na seção dispositivos alguns exemplos.
+
+Dessa forma as interfaces para PDF devem ser simplificadas e construidas de maneira a suportar a interação com esses dispositivos ou outros programas que simuam interfaces como câmeras inteligentes ou sensores de movimento.
+
+Na implementação de interfaces para PDV teremos ....
+
 ### PDM - Deficiência Múltipla
