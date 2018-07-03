@@ -31,7 +31,7 @@ Existem algumas dicas básicas para usuários sem nenhuma nescessidade específi
 ### Contraste e cor
 Escolha bem a paleta de cores do seu layout e ccertifique-se de exista contraste suficiente para que usuários com baixa visão possam ver e usar seu aplicativo.
 
-A taxa de contraste representa o quão diferente uma cor é de outra, a relação de contraste geralmente é de 1:1 ou 21:1 ([https://www.w3.org](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html)). Quanto maior a diferença entre os dois numeros maior será a diferença de luminosidade entre as cores. Segundo o World Wide Web Consortium (W3C) a taxa de contraste para textos pequenos deve ser de no mínimo 4:5:1 em relação a seu background, já textos maiores (de tamanhos 14pt - 18pt) deve possuir uma taxa de contraste de ao menos 3:1 em relação a seu background, estas definições também podem ser seguidas para configurar ícones ou outros elementos críticos da interface. Elementos decorativos devem ser destacados apenas se possuirem alguma funcionalidade importante. Para usuários daltônicos deve-se utilizar de outros recursos com indicadores, textura, padrões ou textos para descrever ações ou dados, assim todos os usuários recebeão a mesma quantidade de informações.
+A taxa de contraste representa o quão diferente uma cor é de outra, a relação de contraste geralmente é de 1:1 ou 21:1 ([https://www.w3.org](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html)). Quanto maior a diferença entre os dois numeros maior será a diferença de luminosidade entre as cores. Segundo o World Wide Web Consortium (W3C) a taxa de contraste para textos pequenos deve ser de no mínimo 4:5:1 em relação a seu background, já textos maiores (de tamanhos 14pt - 18pt) deve possuir uma taxa de contraste de ao menos 3:1 em relação a seu background, estas definições também podem ser seguidas para configurar ícones ou outros elementos críticos da interface. Elementos decorativos devem ser destacados apenas se possuirem alguma funcionalidade importante. Para usuários com daltonismo deve-se utilizar de outros recursos como indicadores, como textura, padrões ou textos para descrever ações ou dados, assim todos os usuários receberão a mesma quantidade de informações.
 
 Use simbolos e cores, nunca confie apenas em cores para passar uma mensagem, pois existem diversos tipos de daltonismo que vão dificultar sua transmissão, a utilização conjunta com simbolos onde a atenção do usuário for nescessária pode ser a solução mais prática para estes problemas. Quanto menos cores você utilizar menos chance de haver confusão. Desenhos padronizados e com textura facilitam a visualização e entendimento do usuário que possuir a deficiência. 
 
@@ -61,4 +61,28 @@ O movimento guia o usuário de uma maneira suave pelas transformações de eleme
 2. Desbotamento - Desbotamento refere-se à 			interpolação da opacidade de um elemento. Mesmo 		quando os elementos têm propriedades que não têm 		estados intermediários, o desvanecimento pode 			criar transições suaves. Por exemplo, uma imagem 		pode fazer a transição para outra imagem, 			desvanecendo a opacidade de uma para revelar a 			outra.
 	
 3. Transformação compartilhada - envolve sincronizar 	movimentos de elementos para aumentar a 			continuidade. Por exemplo, se um FAB exibir um 			ícone diferente, pode ser uma distração. Uma 			transformação compartilhada expressa suavemente 		uma mudança nos ícones enquanto os ícones estão em 	movimento.
+
+### Imagens SVG
+SVG ou Vetor Gráfico Redimensionável é um formato de imagem de código aberto que possui um mapa em XML para descrever matematicamnte figuras bidimensionais e pode ser utilizado por todos sem a nescessidade de pagar dinheiro para nenhuma empresa.
+Ultimamente o formato vem sendo utilizado em ícones, porém pode ser útil para qualquer tipo de elemento que venha a ser redimensionado. Mas quanto mais complexa a imagem mais tempo leva para o browser carregá-la, logo usar este tipo de fomato em imagens que possuam um grande numero de detalhes, como fotografias, pode não ser a melhor opção.
+Para criar uma arquivo svg basta escrever o código (em XML) no bloco de notas, salvar o arquivo como .svg e abrí-lo pelo browser. Porém caso não queira criar imagens svg na mão existem ferramentas grátis que oferecem suporte para a conversão de imagens para o formato svg por meio do seu bitmap, como o linkscape.
+Pegamos um código exemplo para demonstração, caso queira testar, basta colar no bloco de notas e salvar como .svg e abrí-lo pelo browser em seguida.
+
+```<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
+    "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve"
+	 width="200px" height="50px"
+	 viewBox="0 0 200 50"
+	 zoomAndPan="disable" >
+	 
+	 <text x="60" y="25">Hello World!</text> <!--tag texto-->
+	 <rect x="10" y="5" width="20" height="20" fill="blue" /> <!--tag rect, criar retangulos, quadrados-->
+	 <rect x="20" y="10" width="160" height="20" fill="green" opacity="0.5" /> 
+	 <rect x="170" y="25" width="20" height="20" fill="blue" />
+
+
+</svg>
+```
 
