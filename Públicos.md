@@ -21,7 +21,7 @@ Nosso foco é trabalhar interfaces homem-máquina, iremos abordar a questão do 
 
 ### PDV - Deficiência Visual
 
-Para implementar interfaces acessíveis para deficiêntes visuais e cegos, é necessário considerar o tipo de deficiencia e nível. Nesse grupo devemos e podemos tratar diversas patologias como perda parcial da visão, daltonismo, cegueira total, etc.
+Para implementar interfaces acessíveis para deficiêntes visuais e cegos, é necessário considerar o tipo de deficiencia e seu nível/grau. Nesse grupo temos diversas, como perda parcial da visão, daltonismo, cegueira total, etc.
 
 
 ### PDF - Deficiência Física
