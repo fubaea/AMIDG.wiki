@@ -51,4 +51,4 @@ Consideramos deficiência múltipla quando nosso público está incluído em mai
 
 A implementação de interfaces para múltiplas deficiencias é um desafio que pode ser atendido com uma interface universal.
 
-Na seção de implemementação PDM práticamente iremos abordar o desenvolvimento de interfaces universais.
+Na seção de implemementação PDM praticamente iremos abordar o desenvolvimento de interfaces universais.
