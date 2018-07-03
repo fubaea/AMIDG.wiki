@@ -13,7 +13,7 @@ Nesta sessão trataremos de especificidades necessárias para o acomodamento de 
 4. Acromia - Este grupo constitui uma minoria muito pequena entre as pessoas que possuem cegueira de cores. Os cones do olho não são funcionais, de modo que os bastões (receptores que só podem diferenciar entre luz e escuridão) são a única fonte disponível de informação visual. Indivíduos com acromia não podem ver todas as cores. A vida deles é um mundo de preto, branco e tons de cinza. Muitas vezes são pobres em acuidade visual e têm uma aversão à luz brilhante. Este é o único grupo para o qual "cegueira de cores" é uma etiqueta que se enquadra, uma vez que todos os outros grupos têm a capacidade de ver alguma cor.
 
 #### Cegueira
- Nesse caso o apelo maior é para a utilização de áudio, recursos vibratórios e naveção por meio de periféricos (joystics/controles) e gestos (touch).
+ O termo cegueira é utilizado normalmente para indicar a total incapacidade visual, entretanto, alguns autores usam-no para englobar também a presença de certa capacidade visual. Diante disso, existe uma dificuldade em encontrar uma definição exata dessa condição, por isso, essa noção pode variar, logo a acessibilidade implementada deve ser baseada nessa hipótese e pensada para todos os diferentes níveis da deficiência.
 
 ### Básico
 
@@ -85,4 +85,5 @@ Pegamos um código exemplo para demonstração, caso queira testar, basta colar 
 
 </svg>
 ```
-
+##### Fonte: 
+[https://tableless.com.br](https://tableless.com.br/imagens-em-alta-resolucao-utilizando-svg/)
