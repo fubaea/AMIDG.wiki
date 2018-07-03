@@ -19,14 +19,20 @@ Nosso foco é trabalhar interfaces homem-máquina, iremos abordar a questão do 
 
 ### PDA - Deficiência Auditiva
 
+
 ### PDV - Deficiência Visual
 
-Para implementar interfaces acessíveis para deficiêntes visuais e cegos, é necessário considerar o tipo de deficiencia e seu nível/grau. Nesse grupo temos diversas, como perda parcial da visão, daltonismo, cegueira total, etc.
+Para público/pessoa com deficência visual incluiremos os cegos, pois muitas considerações no desenvolvimento de interfaces para cegos poderão atender deficiêntes visuais que possuem perda severa de visão. Mas não devemos confundir, isso porque existem diversos tipos de deficiência visual e níveis que vezes possibilitam a utilização da visão para interagir.
+
+É importante entender e pensar na concepção das interfaces para o público, não como uma adaptação, mas sim uma construção de usabilidade para os cegos. Pessoas cegas podem ter perdido a visão por diversar razões ou ter nascido sem a visão, nesse caso, não adianta explicar cores e formas, mas é mais interessante utilizar outros sinais para interação, como sonoros e tácteis.
+
+Por esse motivo essa seção possui maior complexidade de implementação ao considerar todas as possibilidades. Mas com a evolução desse campo de estudos poderemos chegar a um formato cada vez mais usual e de fácil aplicação.
+
 
 
 ### PDF - Deficiência Física
 
-Público ou pessoa com com deficiência física muitas vezes possui impedimentos na utilização de interfaces atuais de sistemas e aplicativos. As interfaces prevêem a interação táctil como gatilho de ações através de telas de toque, mouses, teclados. 
+Público ou pessoa com com deficiência física muitas vezes possui impedimentos na utilização de interfaces atuais de sistemas e aplicativos. As interfaces preveem a interação táctil como gatilho de ações através de telas de toque, mouses, teclados. 
 
 Em alguns casos há impossibilidade desse contato físico com a interface de modo tradicional, sendo necessária a adoção de componentes periféricos para auxiliar as ações. Veja na seção dispositivos alguns exemplos.
 
@@ -35,3 +41,4 @@ Dessa forma as interfaces para PDF devem ser simplificadas e construidas de mane
 Na seção implementação PDV teremos algumas recomendações, casos de uso e sugestões de práticas a serem consideradas na criação de interfaces e sistemas.
 
 ### PDM - Deficiência Múltipla
+
