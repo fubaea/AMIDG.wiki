@@ -29,6 +29,6 @@ Em alguns casos há impossibilidade desse contato físico com a interface de mod
 
 Dessa forma as interfaces para PDF devem ser simplificadas e construidas de maneira a suportar a interação com esses dispositivos ou outros programas que simuam interfaces como câmeras inteligentes ou sensores de movimento.
 
-Na implementação de interfaces para PDV teremos ....
+Na seção implementação PDV teremos algumas recomendações, casos de uso e sugestões de práticas a serem consideradas na criação de interfaces e sistemas.
 
 ### PDM - Deficiência Múltipla
