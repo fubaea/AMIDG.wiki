@@ -19,10 +19,15 @@ Nosso foco é trabalhar interfaces homem-máquina, iremos abordar a questão do 
 
 ### PDA - Deficiência Auditiva
 
+No público/pessoa com deficência auditiva incluímos os surdos. Devemos considerar alguns níveis/graus de surdez, que limitam totalmente ou parcialmente a utilização de sinais sonoros. Ao desenvolver interfaces para surdos em muitas ocasiões atendemos os deficiêntes auditivos com alto grau da deficência. Mas os surdos que nascem sem audição ou que tiveram a audição limitada ainda quando bebê ou criança, muitas vezes não utilizam a língua escrita e gramática para comunicação como as pessoas que foram normalmente alfabetizadas mas perderam a audição.
+
+A comunicação é visual e táctil, com utilização de símbolos, interpretadores de LIBRAS, alertas vibratórios, entre outros. 
+
+Na seção de implementação PDA trazemos uma guia e melhores práticas na implementação de interfaces para esse público. É possível que uma interface universal atenda o público PDA juntamente com PTGD devido a fácil comunicação através de símbolos intuitivos para alcançar as ações.
 
 ### PDV - Deficiência Visual
 
-Para público/pessoa com deficência visual incluiremos os cegos, pois muitas considerações no desenvolvimento de interfaces para cegos poderão atender deficiêntes visuais que possuem perda severa de visão. Mas não devemos confundir, isso porque existem diversos tipos de deficiência visual e níveis que vezes possibilitam a utilização da visão para interagir.
+No público/pessoa com deficência visual incluímos os cegos, pois muitas considerações no desenvolvimento de interfaces para cegos poderão atender deficiêntes visuais que possuem perda severa de visão. Mas não devemos confundir, isso porque existem diversos tipos de deficiência visual e níveis que vezes possibilitam a utilização da visão para interagir.
 
 É importante entender e pensar na concepção das interfaces para o público, não como uma adaptação, mas sim uma construção de usabilidade para os cegos. Pessoas cegas podem ter perdido a visão por diversar razões ou ter nascido sem a visão, nesse caso, não adianta explicar cores e formas, mas é mais interessante utilizar outros sinais para interação, como sonoros e tácteis.
 
