@@ -9,3 +9,6 @@ Para entender o público temos um capítulo o seção específica que explica qu
 
 [Públicos ou grupos de usuários](https://github.com/fubaea/AMIDG/wiki/P%C3%BAblicos)
 
+Em seguida temos que definir os níveis de acessibilidade ou quão preparada está nossa interface para um desenho universal. Os níveis classificam a interface a estarem aptas para públicos(grupos) específicos, ou universal.
+
+[Níveis de Acessibilidade](https://github.com/fubaea/AMIDG/wiki/N%C3%ADveis-de-Acessibilidade)
