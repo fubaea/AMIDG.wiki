@@ -12,3 +12,10 @@ Para entender o público temos um capítulo o seção específica que explica qu
 Em seguida temos que definir os níveis de acessibilidade ou quão preparada está nossa interface para um desenho universal. Os níveis classificam a interface a estarem aptas para públicos(grupos) específicos, ou universal.
 
 [Níveis de Acessibilidade](https://github.com/fubaea/AMIDG/wiki/N%C3%ADveis-de-Acessibilidade)
+
+Outra informação muito importante está nas conexões e dispositivos (interfaces) existentes que complementam ou possibilitam a interação dos usuários com o sistema, através de hardware propriamente desenvolvidos para determinado público tornam possível tal interação. 
+
+Esses dispositivos são também interfaces, são desenvolvidos e fornecidos por empresas de mercado com seus drivers e cotectores, consideramos como interfaces externas complementares ao sistema ou interface que queremos desenvolver.
+
+[Dispositivos](https://github.com/fubaea/AMIDG/wiki/Dispositivos)  
+
