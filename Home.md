@@ -19,3 +19,14 @@ Esses dispositivos são também interfaces, são desenvolvidos e fornecidos por 
 
 [Dispositivos](https://github.com/fubaea/AMIDG/wiki/Dispositivos)  
 
+Temos que conhecer esses dispositivos e preparar nossos projetos para que considerem em sua concepção essa interação. Conhecendo os dispositivos de mercado diminuímos nossos limites.
+
+Com essas informações podemos criar guias de implementação de sistemas e interfaces para atender diversos públicos, nosso objeto de estudo inicialmente é o desenvolvimento de interfaces para dispositivos móveis, mas muitas dessas guias podem ser aplicadas em outras interfaces digitais ou físicas.
+
+Veremos como implementar interfaces acessíveis ou universais em:
+
+[Implementação](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o)
+
+Lembrando que todos podem contribuir para enriquecimento do conhecimento e estudos de interfaces acessíveis, inclusive com a construção deste documento que estará em constante evolução.
+
+Envie um e-mail para [contato@fubaea.com.br](mailto:contato@fubaea.com.br) para solicitar acesso e enviar contribuição.
