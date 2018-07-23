@@ -28,5 +28,18 @@ Se possível oferecer o máximo de controle possível ao usuário sobre o aplica
  O feedback nas ações do usuário é de extrema importância para ajudar na compreensão e acompanhamento das atividades na tela.
 
  Durante o preenchimento de formulários ofereça instruções claras e mensagens de erro, indique também possíveis soluções se disponível. 
+
+
+##### Fontes:
+
+ https://www.clearhelper.org/resources/CWA/Evals/
+
+https://medium.com/google-design/a-summer-designing-for-autism-5859f8096b0b
+
+https://www.boia.org/blog/how-web-accessibility-affects-people-with-autism
+
+https://www.focoeducacaoprofissional.com.br/blog/tgd-asperger-tdah-rett-autismo-cursos-online
+
+https://novaescola.org.br/conteudo/51/o-que-sao-os-transtornos-globais-do-desenvolvimento-tgd
   
 
