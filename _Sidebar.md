@@ -13,6 +13,6 @@
 * [PDA - Deficiência Auditiva](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o-PDA)
 * [PDV - Deficiência Visual](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o-PDV)
 * [PDF - Deficiência Física](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o-PDF)
-* PDM - Deficiência Múltipla
+* [PDM - Deficiência Múltipla](https://github.com/fubaea/AMIDG/wiki/Implementa%C3%A7%C3%A3o---PDM)
 
 [Créditos](https://github.com/fubaea/AMIDG/wiki/Cr%C3%A9ditos)
