@@ -41,3 +41,13 @@ https://www.focoeducacaoprofissional.com.br/blog/tgd-asperger-tdah-rett-autismo-
 https://novaescola.org.br/conteudo/51/o-que-sao-os-transtornos-globais-do-desenvolvimento-tgd
   
 ## PECS
+
+Sistema de Comunicação por Troca de Figuras (do Inglês, Picture Exchange Communication System)
+
+
+##### Fontes:
+[O que é PECS?](http://www.pecs-brazil.com/pecs.php)
+
+## Exemplos
+
+
