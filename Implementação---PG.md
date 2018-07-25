@@ -1,0 +1,3 @@
+Público Geral
+
+Existem diversas considerações...
