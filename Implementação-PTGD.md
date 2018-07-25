@@ -30,7 +30,7 @@ Se possível oferecer o máximo de controle possível ao usuário sobre o aplica
 
 ##### Fontes:
 
- https://www.clearhelper.org/resources/CWA/Evals/
+https://www.clearhelper.org/resources/CWA/Evals/
 
 https://medium.com/google-design/a-summer-designing-for-autism-5859f8096b0b
 
@@ -40,4 +40,4 @@ https://www.focoeducacaoprofissional.com.br/blog/tgd-asperger-tdah-rett-autismo-
 
 https://novaescola.org.br/conteudo/51/o-que-sao-os-transtornos-globais-do-desenvolvimento-tgd
   
-
+## PECS
