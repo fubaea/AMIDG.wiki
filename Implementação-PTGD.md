@@ -1,18 +1,16 @@
 # Interfaces para portadores de Transtorno Global de Desenvolvimento
 
-Transtornos Globais de Desenvolvimento (TGD) são distúrbios no desenvolvimento social que causam variações de comportamento, atenção, humor, sensibilidade e também podem problemas de coordenação motora. Existem variações para os diferentes tipos de transtornos globais, que são síndrome de Asperger, síndrome de Rett, síndrome de Heller, síndrome de Kanner e transtornos globais de desenvolvimento não específicos; tudo isso se tornou parte dos Transtornos do Espectro Autista(TEA).
-
-#### Transtornos do Escpectro Autista (TEA)
-   * Síndrome de Asperger - Faz parte dos Transtornos Globais de Desenvolvimento de Altas Habilidades. Entre as principais estão a capacidade de reciocínio e memória muito acima da média. Ainda assim causa dificuldades significativas nas interações sociais e comunicação não-verbal, além de padrões de comportamento repetitivos e interesses restritos.
+São condições que surgem no período de desenvolvimento, geralmente antes de a criança ingressar na escola e são caracterizados por transtornos que ocasionam prejuízo clinicamente significativos nas áreas sociais, ocupacionais ou outras áreas importantes de funcionamento atual do paciente. Estes devem surgem logo nos primeiros anos de desenvolvimento ou podem não estar totalmente manifestos até que as nescessidades sociais comecem a exceder seus limites ou podem ainda permanecer mascarados por estratégias de aprendizado ao longo da vida.
+ Algumas das mais comuns e persistentes dificuldades dos pacientes são: 
+- Limitação na reciprocidade social e emocional;
+ - Limitação nos comportamentos de comunicação não verbal utilizados para interação social;
+- Limitação em iniciar, manter e entender relacionamentos, variando de dificuldades como adaptação de comportamento para se ajustar as diversas situações sociais.
  
-   
-    * síndrome de Rett - Um dos tipos mais graves de autismo que apresenta seus sintomas logo nos primeiros anos de desenvolvimento. Causa uma grave deficiência intelectual e psicomotra, comprometendo os movimentos e pode interromper o crescimento do crânio.
-
-    * Síndrome de Heller- Assim como a Síndrome de Rett, também apresenta seus sintomas nos primeiros anos de vida, porém as habilidades que começam a ser perdidas são a de comunicação verbal e não-verbal, relacionamento interpessoal, linguagem, controle esfincteriano e outras habilidades motoras.
-
-    * Síndrome de Kanner - Também apresenta seus sintomas em lactentes e crianças, pode causar falta de comunicação e habilidades sociais. A maioria dos sintomas varia de paciente para paciente, como sensibilidade ao som, olfato, paladar e tato. Podem também apresentar comportamentos agressivos/autoagressivos.
-
-    * Transtornos Globais do Desenvolvimento e Altas Habilidades (TGDAH) - Possuem características bem mais brandas do que as apresentadas pelo autismo, porém quantitativamente menores, não podendo ser classificaada como autismo e nenhuma outra Síndrome. 
+É comum também observar padrões restritos e repetitivos de comportamento, interesses ou atividades, manifestadas pelo menos por dois dos seguintes aspectos observados pela história clínica.
+- Movimentos repetitivos e estereotipados no uso de objetos ou fala;
+ - Insistência nas mesmas coisas, aderência inflexível ás rotinas ou padrões ritualísticos de comportamentos verbais e não verbais;
+ - Interesses restritos que são anormais na intensidade e foco;
+ - Hiper ou hiporreativo a estímulos sensoriais do ambiente.
 
 #### Desenvolvimento
 
