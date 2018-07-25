@@ -1,4 +1,4 @@
-# Interfaces para portadores de Transtorno Global de Desenvolvimento
+# Interfaces para pessoas com Transtorno Global de Desenvolvimento
 
 São condições que surgem no período de desenvolvimento, geralmente antes de a criança ingressar na escola e são caracterizados por transtornos que ocasionam prejuízo clinicamente significativos nas áreas sociais, ocupacionais ou outras áreas importantes de funcionamento atual do paciente. Estes devem surgem logo nos primeiros anos de desenvolvimento ou podem não estar totalmente manifestos até que as nescessidades sociais comecem a exceder seus limites ou podem ainda permanecer mascarados por estratégias de aprendizado ao longo da vida.
  Algumas das mais comuns e persistentes dificuldades dos pacientes são: 
@@ -12,7 +12,7 @@ São condições que surgem no período de desenvolvimento, geralmente antes de 
  - Interesses restritos que são anormais na intensidade e foco;
  - Hiper ou hiporreativo a estímulos sensoriais do ambiente.
 
-#### Desenvolvimento
+#### Criação de Interfaces
 
  Por possuir muitos sintomas e por estes serem muito abrangentes, desenvolver aplicativos acessíveis para usuários com TGD se torna um grande desafio. Para ajudar a lidar com a facilidade de distração do usuário o aplicativo deve conter uma navegação e um layout consistente por toda a tela. Ações iguais ou simmilares em interfaces similares devem reproduzir resultados previsíveis. Os elementos da tela, tais como espaços em branco, diferentes cores e imagens devem guiar a atenção do usuário para o conteúdo desejado. Evite fazer backgrounds com sons que possam atrapalhar o usuário (se for realmente nescessário, ofereça a opção de ligar e desligar), backgrounds com muitos elementos visuais também podem atrapalhar a usabilidade do aplicativo, cores sólidas e menos contrastantes podem ser uma boa opção.
  
