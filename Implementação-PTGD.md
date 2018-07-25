@@ -12,7 +12,7 @@ São condições que surgem no período de desenvolvimento, geralmente antes de 
  - Interesses restritos que são anormais na intensidade e foco;
  - Hiper ou hiporreativo a estímulos sensoriais do ambiente.
 
-#### Criação de Interfaces
+### Criação de Interfaces
 
  Por possuir muitos sintomas e por estes serem muito abrangentes, desenvolver aplicativos acessíveis para usuários com TGD se torna um grande desafio. Para ajudar a lidar com a facilidade de distração do usuário o aplicativo deve conter uma navegação e um layout consistente por toda a tela. Ações iguais ou simmilares em interfaces similares devem reproduzir resultados previsíveis. Os elementos da tela, tais como espaços em branco, diferentes cores e imagens devem guiar a atenção do usuário para o conteúdo desejado. Evite fazer backgrounds com sons que possam atrapalhar o usuário (se for realmente nescessário, ofereça a opção de ligar e desligar), backgrounds com muitos elementos visuais também podem atrapalhar a usabilidade do aplicativo, cores sólidas e menos contrastantes podem ser uma boa opção.
  
