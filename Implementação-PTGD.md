@@ -2,9 +2,9 @@
 
 São condições que surgem no período de desenvolvimento, geralmente antes da criança ingressar na escola e são caracterizados por transtornos que ocasionam prejuízo clinicamente significativos nas áreas sociais, ocupacionais ou outras áreas importantes de funcionamento atual da pessoa. Essas condições surgem logo nos primeiros anos de desenvolvimento ou podem não estar totalmente manifestas até que as necessidades sociais comecem a exceder seus limites ou podem ainda permanecer mascaradas por estratégias de aprendizado ao longo da vida.
  Algumas das mais comuns e persistentes dificuldades são: 
-- na reciprocidade social e emocional;
-- nos comportamentos de comunicação não verbal utilizados para interação social;
-- em iniciar, manter e entender relacionamentos, variando de dificuldades como adaptação de comportamento para se ajustar as diversas situações sociais.
+- Na reciprocidade social e emocional;
+- Nos comportamentos de comunicação não verbal utilizados para interação social;
+- Em iniciar, manter e entender relacionamentos, variando de dificuldades como adaptação de comportamento para se ajustar as diversas situações sociais.
  
 É comum também observar padrões restritos e repetitivos de comportamento, interesses ou atividades, manifestadas pelo menos por dois dos seguintes aspectos observados pela história clínica.
 - Movimentos repetitivos e estereotipados no uso de objetos ou fala;
