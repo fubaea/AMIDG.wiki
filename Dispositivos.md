@@ -107,6 +107,8 @@ Dentro dos smartphones os giroscópios não possuem rodas e alavancas como os tr
 
 [http://sensorwiki.org](http://sensorwiki.org/doku.php/sensors/gyroscope)
 
+3. #####Magnetrômetro: 
+
 Analisar:
 
 [Activity Recognition with Smartphone Sensors](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6838194)
