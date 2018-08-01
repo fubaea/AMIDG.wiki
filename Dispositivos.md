@@ -107,8 +107,14 @@ Dentro dos smartphones os giroscópios não possuem rodas e alavancas como os tr
 
 [http://sensorwiki.org](http://sensorwiki.org/doku.php/sensors/gyroscope)
 
-3. #####Magnetrômetro: 
+3. ##### Magnetrômetro: 
 
+Um dos três principais recursos responsáveis por descobrir onde o dispositivo se encontra fisicamente é o magnetrômetro. Este mede campos magnéticos e pode nos dizer em que direção o norte fica variando a saída de voltagem para o telefone.
+ Entretanto o sensor não funciona sozinho para seu propósito primário, que é o interior de aplicativos de mapeamento - ele opera em conjunto com os dados provenientes do acelerômetro do telefone e da unicade de GPS para descobrir o paradeiro do mundo e de que maneira você está. reapontando (muito útil para essas rotas de navegação detalhadas).
+
+4. ##### GPS:
+
+Unidades de GPS dentro dos dispositivos recebe um ping de um satélite do espaço para descobrir em que parte do planeta você está. Este não utiliza os dados do seu telefone, por isso você ainda consegue ver a sua localização mesmo quando o smartphone está sem sinal, mesmo que a resolução do mapa seja bem baixa. O sensor de GPS se conecta com múltiplos satélites para calcular onde você está baseado nos ângulos de intersecção. Se nenhum satélite for encontrado, pode ser por conta de locais fechadoos ou a camada de nuvens pode estar muito pesada.
 Analisar:
 
 [Activity Recognition with Smartphone Sensors](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6838194)
