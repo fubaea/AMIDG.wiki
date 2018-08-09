@@ -61,7 +61,8 @@ O PECS-Adaptado tem o mesmo objetivo final do PECS original, porém, algumas mod
 
 
 ##### Fontes:
-[O que é PECS?](http://www.pecs-brazil.com/pecs.php)
+
+WALTER, C.C.F. Comunicação Alternativa para pessoas com autismo: o que as pesquisas revelam sobre o uso do PECS por pessoas com autismo. In: Deliberato, D.; Gonçalvez, M.J.; Macedo, E. C. Comunicação Alternativa: Teoria, prática, tecnologias e pesquisa. SP: Memnon Edições científicas, pp. 96-106, 2009.
 
 ## Exemplos
 
