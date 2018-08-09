@@ -40,7 +40,24 @@ https://novaescola.org.br/conteudo/51/o-que-sao-os-transtornos-globais-do-desenv
   
 ## PECS
 
-Sistema de Comunicação por Troca de Figuras (do Inglês, Picture Exchange Communication System)
+PECS (Picture Exchange Communication Sytem) ou Sistema de comunicação por imagens, foi desenvolvido para crianças autistas e com déficit severo na comunicação oral.
+
+O sistema consiste no intercâmbio de figuras como uma forma interatva de transmitir uma mensagem a alguém.
+
+No Brasil foi proposta uma versão modificada do sistema, com modificações em sua forma de aplicação e registro, esta foi denominada PECS-Adaptado (Walter,2000). As adaptações se baseiam na metodologa do Currículo Funcional Natural(Leblanc, 1991)
+
+O programa de comunicação alternativa através do PECS-Adaptado se inicia com atos funcionais que coloca a criança em contato com reforçadores naturalmente eficazes, representados por itens mais desejados e nescessários, selecionados peviamente pelos familiares e pelo professor.
+
+O PECS-Adaptado tem o mesmo objetivo final do PECS original, porém, algumas modificações foram nescessárias ao se associar esse método ao Currículo Funcional Natural. No PECS adaptado o método de implementação tem 5 fases, estas consistem em: 
+
+ 1. Troca de figura com auxílio máximo;
+ 2. Aumentar a espontaneidade;
+ 3. Discriminar Figuras (Fase 3a) e diminuir o tamnho das figuras (Fase 3b);
+ 4. Estruturar frases simples;
+ 5. Estruturar frases complexas e aumento do vocabulário;
+
+ É importante destacar que nem todos os aspectos da comunicação podem ser substituídos quando a CAA(Comunicação Alternativa Ampliada) é utilizada, mas ainda assim é um dos mais acessíveis meios de comunicação alternativa.
+
 
 
 ##### Fontes:
